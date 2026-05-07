@@ -13,9 +13,8 @@ import (
 )
 
 func main() {
-	fmt.Println("hello world")
 	// ResetDB()
-	// Start()
+	Start()
 	// time.Sleep(time.Second * 4)
 }
 
